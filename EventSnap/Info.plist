@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSCameraUsageDescription</key>
+	<string>イベントの写真を撮影するためにカメラを使用します</string>
+
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>撮影した写真を保存するために写真ライブラリへのアクセスが必要です</string>
+
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>アルバムから写真を選択するために写真ライブラリへのアクセスが必要です</string>
+
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIImageName</key>
+		<string>LaunchImage</string>
+		<key>UIColorName</key>
+		<string>AccentColor</string>
+	</dict>
+
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<true/>
+	</dict>
+
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>fetch</string>
+		<string>remote-notification</string>
+	</array>
+
+	<key>CFBundleDisplayName</key>
+	<string>EventSnap</string>
+
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+
+	<key>CFBundleVersion</key>
+	<string>1</string>
+
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>camera-front</string>
+		<string>camera-back</string>
+	</array>
+
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+</dict>
+</plist>
